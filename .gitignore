@@ -1,0 +1,36 @@
+# Private environment and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# Local tooling and editor settings
+.github/modernize/
+.vscode/
+.idea/
+.codex/
+.agents/
+# Local video production and recording intermediates
+/demo/*
+!/demo/EnquiryAI_Demonstration.mp4
+*.log
+*.tmp
+*.webm
+Thumbs.db
+.DS_Store
